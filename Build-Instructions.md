@@ -1,6 +1,16 @@
 Pre-requisites
 --------------
 
+Maven
+-----
+
+At least Maven 3.0.4
+
+Java
+-----
+
+You will need at least Java 6
+
 tween-engine
 --------------
 
@@ -21,7 +31,7 @@ mvn install:install-file -Dfile=tween-engine-api-sources.jar -DgroupId=aurelienr
 *NOTE* I have bundled the relevant libraries under the "lib" directory for now. I may remove them in which case you will have to follow the manual instructions above.
 
 Build
-=====
+-----
 
 To build the main library it's a straightforward maven build.
 
