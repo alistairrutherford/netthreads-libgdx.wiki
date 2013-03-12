@@ -1,7 +1,7 @@
 Pre-requisites
 --------------
 
-1 tween-engine
+tween-engine
 --------------
 
 The project is fully mavenized with all of the libraries you will need with one exception. The "tween engine" will have to be installed into your local repository.
@@ -21,7 +21,7 @@ mvn install:install-file -Dfile=tween-engine-api-sources.jar -DgroupId=aurelienr
 *NOTE* I have bundled the relevant libraries under the "lib" directory for now. I may remove them in which case you will have to follow the manual instructions above.
 
 Build
------
+=====
 
 To build the main library it's a straightforward maven build.
 
