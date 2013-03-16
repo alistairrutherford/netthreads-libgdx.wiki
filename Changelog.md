@@ -5,5 +5,5 @@
 
 16-02-2013
 
-- Fixed bug in AppInjector where the static injector wasn't recreated afte a tear-down by the OS.
+- Fixed bug in AppInjector where the static injector wasn't recreated after a tear-down by the OS.
 - Removed ActorEx which wasn't needed anymore since the core library fixed the problem it was trying to solve.
