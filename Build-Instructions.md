@@ -43,4 +43,8 @@ To build the Eclipse project run the following Maven command in the root of the 
 
 mvn eclipse:eclipse
 
-You will also have to ensure the M2_REPO classs path variable is set in your Eclipse. Go to Window->Preferences->Java->Build Path->Classpath Variables and add M2_REPO. The path you put in is the path to your local repo i.e. c:\Users\Alistair\.m2\repo (for windows, I have no idea what it would be for Mac or Linux).
+You will also have to ensure the **M2_REPO** class path variable is set in your Eclipse. Go to:
+
+    Window->Preferences->Java->Build Path->Classpath Variables
+
+Add **M2_REPO**. Enter the path to your local repo e.g. **c:\Users\Alistair\.m2\repo** (for windows, I have no idea what it would be for Mac or Linux).
