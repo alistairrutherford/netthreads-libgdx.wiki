@@ -7,3 +7,7 @@
 
 - Fixed issue #2 a bug in AppInjector where the static injector wasn't recreated after a tear-down by the OS.
 - Removed ActorEx which wasn't needed anymore since the core library fixed the problem it was trying to solve.
+
+28-07-2014
+
+The core library has been updated to work with v1.2.0 of LibGDX. This long awaited update pulls the LibGDX from the Sonatype central repo so build is seamless.
