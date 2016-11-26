@@ -1,3 +1,7 @@
+25-11-2016
+
+- Converted to use gradle build and Android Studio.
+
 15-03-2013
 
 - Fixed issue #1 where  Layer hit test was blocking the test from continuing down the scene graph.
