@@ -1,5 +1,8 @@
 Pre-requisites
 --------------
+Maven
+------
+You will need to install maven to publish the third party jars to the local repo. There must be a way to get gradle to do this but I haven't figured it out yet.
 
 Java
 -----
@@ -12,6 +15,8 @@ Third Party jars
 The "tween engine" and "fixture atlas"  will have to be installed into your local repository.
 
 I have bundled the relevant jars under the lib folder. To install run the install-libs.bat (windows) or install-libs.sh shell script (osx/linux).
+
+*NOTE* For the windows platform you will have to edit the settings.bat file to set the appropriate path to your maven installation. For the shell script you edit the MAVEN_HOME 
 
 Build
 -----
