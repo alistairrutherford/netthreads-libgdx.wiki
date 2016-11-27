@@ -26,3 +26,7 @@ To build the main library it's a straightforward maven build.
 gradlew build
 
 You will then need to publish to your local repo. You can use the publish.bat (windows) or publish.sh (osx/linux) scripts.
+
+*NOTE*:On OSX or Linux you may have to make the gradlew command executable.
+
+*chmod +x gradlew*
